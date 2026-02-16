@@ -1,0 +1,29 @@
+name: shopping
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/shoes.png
+    - assets/images/watch.png
+    - assets/images/bag.png
+    - assets/images/glass.png
+    - assets/images/shirt.png
+    - assets/images/buds.png
+    - assets/images/phone.png
+    - assets/images/mouse.png
